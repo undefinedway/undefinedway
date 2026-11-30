@@ -6,108 +6,46 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=EBA5C5&center=true&vCenter=true&width=600&lines=%24+loading+another+unfinished+project...;%24+somewhere+between+reality+and+fiction...;%24+listening+to+the+same+song+again...;error%3A+still+figuring+things+out." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=EBA5C5&center=true&vCenter=true&width=600&lines=%24+exploring+the+unknown...;%24+turning+ideas+into+pixels...;%24+somewhere+between+code+and+chaos...;status%3A+under+construction." alt="Typing SVG" />
 
-**`arth` — student developer**
+**student developer · creative mind**
 
-*collecting little moments, fictional worlds, and unfinished ideas.*
+*an archive of things i'm making and things i find interesting.*
 
 <br>
 
-[ about ](#about-me) · [ toolbox ](#toolbox) · [ interests ](#outside-the-terminal) · [ currently ](#currently)
+[ about ](#about) · [ stack ](#tech-stack) · [ corner ](#pixel-corner) · [ playlist ](#now-playing)
 
 </div>
 
 ---
 
-## ୨୧ about me
+## ୨୧ about
 
-```yaml
-user:
-  name: arth
-  role: student & aspiring developer
-  status: still learning
-  location: somewhere on earth
-
-  interests:
-    - software development
-    - anime & fictional worlds
-    - alternative rock
-    - aviation
-    - random late-night thoughts
-
-  personality:
-    - observant
-    - occasionally chaotic
-    - professional overthinker
+```text
+> user: arth
+> focus: software development
+> currently: learning & experimenting
+> status: under construction
 ```
 
-hi, i'm arth.
+Interested in building things, exploring ideas, and understanding how technology works.
 
-a student who spends time learning how things work, breaking things (sometimes unintentionally), and trying to build something of my own.
-
-i'm interested in technology, but there's more to me than just code.
-
-sometimes you'll find me exploring a new framework, listening to the same song for the hundredth time, or getting emotionally attached to fictional characters.
-
-still a work in progress. always have been.
-
-<details>
-<summary>♡ a few more things</summary>
-
-- currently exploring web and mobile development.
-- curious about cybersecurity, cloud computing, and how systems work.
-- can spend hours appreciating a good soundtrack.
-- has a soft spot for anime, especially stories that feel a little too real.
-- probably has too many unfinished ideas.
-
-</details>
+A little bit of everything, nothing completely figured out.
 
 ---
 
-## ୨୧ toolbox
+## ୨୧ tech stack
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,dart,flutter,mysql,git,github,vscode&theme=dark" alt="Tech stack" />
 
-<br>
-
-*tools i've encountered along the way.*
-
 </div>
 
 ---
 
-## ୨୧ outside the terminal
-
-<div align="center">
-
-| | |
-|:---:|:---|
-| 🎧 | **music** — MCR, A7X, Linkin Park, Green Day, SOAD, PTV, and more. |
-| 🎬 | **anime** — Howl's Moving Castle, 86, Frieren, Bocchi the Rock! |
-| ✈️ | **aviation** — fascinated by aircraft, especially fighter jets. |
-| 🎮 | **games** — currently wandering around Punishing: Gray Raven. |
-| 📖 | **reading** — occasionally escaping into fictional worlds. |
-
-</div>
-
----
-
-## ୨୧ currently
-
-```text
-[ learning ]   web & mobile development
-[ exploring ]  cybersecurity / cloud
-[ listening ]  alternative rock
-[ watching ]   something animated
-[ thinking ]   probably about something random
-```
-
----
-
-## ୨୧ little pixel corner
+## ୨୧ pixel corner
 
 <div align="center">
 
@@ -115,9 +53,9 @@ still a work in progress. always have been.
 
 <br>
 
-`[ STATUS: ONLINE ]` · `[ BRAIN: 404 NOT FOUND ]`
+`[ STATUS: ONLINE ]` · `[ MODE: IDLE ]`
 
-*just another quiet corner of the internet.*
+*somewhere on the internet.*
 
 </div>
 
@@ -131,13 +69,13 @@ still a work in progress. always have been.
 
 <br>
 
-**♫ soundtrack of the moment**
+**♫ recently played**
 
 <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_SPOTIFY_USER_ID&count=3&theme=dark&bg_color=261923&text_color=F4B5D0&artist_color=D5A9BD&meta_color=B78A9F&accent_color=EBA5C5&logo_color=EBA5C5&radius=12&now_playing=1&progress=1&album=1&avatar=0&footer=off" width="100%" alt="Spotify recently played" />
 
 <br>
 
-*some songs feel like places you can return to.*
+*press play, disappear for a while.*
 
 </div>
 
@@ -145,12 +83,10 @@ still a work in progress. always have been.
 
 <div align="center">
 
-### ♡ end of transmission
-
-*not everything needs to be figured out right now.*
+*still figuring it out.*
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:382536,50:9C587A,100:E9A5C4&height=3&section=footer" width="100%" alt="footer" />
 
-<sub>built with curiosity, a little chaos, and too much music.</sub>
+<sub>made with curiosity & caffeine-free late nights.</sub>
 
 </div>

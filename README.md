@@ -8,7 +8,7 @@
 
 **student developer · anime enthusiast**
 
-learning to build things, one line at a time.
+belum selesai woik.
 
 </div>
 
@@ -16,7 +16,7 @@ learning to build things, one line at a time.
 
 <div align="center">
 
-*lost somewhere between code and fiction.*
+*yo, idk man.*
 
 </div>
 <!--

@@ -1,4 +1,5 @@
 ## well, well, well.
+<img width="735" height="449" alt="artist_ kurousagi_man" src="https://github.com/user-attachments/assets/129ef18e-909c-4e86-bfaf-1f827c3841fa" />
 
 <!--
 **undefinedway/undefinedway** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

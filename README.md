@@ -6,7 +6,7 @@
 <img width="480" height="270" alt="Bocchi Hitori GIF" src="https://github.com/user-attachments/assets/337e13c9-cf4a-442c-b8e1-a099a0b649b0" />
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3000&pause=1000&color=EBA5C5&center=true&vCenter=true&width=500&lines=hello%2C+world.+%3C3;just+a+girl+with+a+guitar.;learning+to+code%2C+one+line+at+a+time." alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=EBA5C5&center=true&vCenter=true&width=600&lines=%24+initializing+midnight+thoughts...;%24+compiling+unfinished+dreams...;%24+searching+for+something+undefined...;status%3A+still+figuring+it+out." alt="Typing animation">
 
 **student developer · anime enthusiast · music lover**
 

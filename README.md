@@ -1,7 +1,7 @@
 <!-- xixixi -->
  <div align="center">
 
-<img src="Bocchi Hitori GIF.gif" width="100%" alt="Bocchi Hitori">
+<img width="480" alt="Bocchi Hitori GIF" src="https://github.com/user-attachments/assets/337e13c9-cf4a-442c-b8e1-a099a0b649b0" />
 
 <br>
 

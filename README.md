@@ -40,8 +40,6 @@ hi! i'm a student developer who enjoys exploring the world of programming (iykyk
 - music is my comfort zone.
 - ˙𐃷˙
 
-*small steps are still progress.*
-
 </details>
 
 ---

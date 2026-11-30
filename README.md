@@ -6,15 +6,15 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=EBA5C5&center=true&vCenter=true&width=600&lines=%24+exploring+the+unknown...;%24+turning+ideas+into+pixels...;%24+somewhere+between+code+and+chaos...;status%3A+under+construction." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=EBA5C5&center=true&vCenter=true&width=600&lines=%24+exploring+the+unknown...;%24+learning+something+new...;%24+under+construction." alt="Typing SVG" />
 
-**student developer · creative mind**
+**arth · student developer**
 
-*an archive of things i'm making and things i find interesting.*
+*just figuring things out, one line at a time.*
 
 <br>
 
-[ about ](#about) · [ stack ](#tech-stack) · [ corner ](#pixel-corner) · [ playlist ](#now-playing)
+[ about ](#about) · [ currently learning ](#currently-learning) · [ pixel corner ](#pixel-corner)
 
 </div>
 
@@ -23,23 +23,24 @@
 ## ୨୧ about
 
 ```text
-> user: arth
-> focus: software development
-> currently: learning & experimenting
-> status: under construction
+> learning
+> experimenting
+> creating little things
 ```
 
-Interested in building things, exploring ideas, and understanding how technology works.
-
-A little bit of everything, nothing completely figured out.
+Interested in software development and exploring new things.
 
 ---
 
-## ୨୧ tech stack
+## ୨୧ currently learning
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,dart,flutter,mysql,git,github,vscode&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,dart,flutter,mysql,git&theme=dark" alt="Currently learning" />
+
+<br>
+
+*one step at a time.*
 
 </div>
 
@@ -61,32 +62,12 @@ A little bit of everything, nothing completely figured out.
 
 ---
 
-## ୨୧ now playing
-
 <div align="center">
 
-<img src="./assets/pink-cassette.gif" width="100" alt="pink cassette" />
-
-<br>
-
-**♫ recently played**
-
-<img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=YOUR_SPOTIFY_USER_ID&count=3&theme=dark&bg_color=261923&text_color=F4B5D0&artist_color=D5A9BD&meta_color=B78A9F&accent_color=EBA5C5&logo_color=EBA5C5&radius=12&now_playing=1&progress=1&album=1&avatar=0&footer=off" width="100%" alt="Spotify recently played" />
-
-<br>
-
-*press play, disappear for a while.*
-
-</div>
-
----
-
-<div align="center">
-
-*still figuring it out.*
+*still a work in progress.*
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:382536,50:9C587A,100:E9A5C4&height=3&section=footer" width="100%" alt="footer" />
 
-<sub>made with curiosity & caffeine-free late nights.</sub>
+<sub>made with curiosity and a little bit of chaos.</sub>
 
 </div>

@@ -28,18 +28,17 @@ INTERESTS : anime, music, programming
 MOOD      : lost in my own thoughts
 ```
 
-hi! i'm a student developer who enjoys exploring the world of programming.
+hi! i'm a student developer who enjoys exploring the world of programming (iykyk).
 
-i like creating little things, discovering new technologies, and getting lost in fictional worlds.
 
 <details>
-<summary>♡ more about me</summary>
+<summary>𖥔 ݁  more about me</summary>
 
 - currently studying software development.
 - interested in web development.
 - anime enthusiast.
 - music is my comfort zone.
-- still learning, still experimenting.
+- ˙𐃷˙
 
 *small steps are still progress.*
 
@@ -47,7 +46,7 @@ i like creating little things, discovering new technologies, and getting lost in
 
 ---
 
-## ୨୧ tools & technologies
+## ✴︎ tools & technologies
 
 <div align="center">
 
@@ -71,7 +70,7 @@ i like creating little things, discovering new technologies, and getting lost in
 
 <div align="center">
 
-### ♡ a little note
+### 𝄞 a little note :]
 
 *you don't have to be perfect to create something beautiful.*
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:382536,50:9C587A,100:E9A5C4&height=3&section=footer" width="100%" alt="footer">

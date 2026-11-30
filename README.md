@@ -1,7 +1,7 @@
 <!-- xixixi -->
  <div align="center">
 
-<img src="./Bocchi%20Hitori%20GIF.gif" width="100%" alt="Bocchi Hitori">
+<img src="Bocchi Hitori GIF.gif" width="100%" alt="Bocchi Hitori">
 
 <br>
 

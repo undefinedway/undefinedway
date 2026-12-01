@@ -9,11 +9,7 @@
 
 **student developer · anime enthusiast**
 
-*learning to build things, one line at a time.*
-
 <br>
-
-[ about me ](#about-me) · [ skills ](#tools--technologies) · [ thoughts ](#fragments-of-thought) 
 
 </div>
 
@@ -21,12 +17,9 @@
 
 ## ୨୧ about me
 
-```text
-NAME      : arth;
-STATUS    : learning & creating
-INTERESTS : anime, music, programming
-MOOD      : lost in my own thoughts
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=%24+cat+identity.txt;name+%3D+%22arth%22;definition+%3D+incomplete;purpose+%3D+undefined;version+%3D+evolving" />
+</p>
 
 hi! i'm a student developer who enjoys exploring the world of programming (iykyk).
 

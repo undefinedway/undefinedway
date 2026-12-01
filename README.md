@@ -5,7 +5,9 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=3500&pause=1200&color=EBA5C5&center=true&vCenter=true&width=600&lines=%24+initializing+midnight+thoughts...;%24+compiling+unfinished+dreams...;%24+searching+for+something+undefined...;status%3A+still+figuring+it+out." alt="Typing animation">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1200&pause=250&color=FFFFFF&multiline=true&repeat=true&width=520&height=100&lines=NAME++++++%3A+arth;STATUS++++%3A+not_initialized;INTERESTS+%3A+access_denied;MOOD++++++%3A+undefined" />
+</p>
 
 **student developer · anime enthusiast**
 

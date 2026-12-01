@@ -18,7 +18,7 @@
 ## ୨୧ about me
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=%24+cat+identity.txt;name+%3D+%22arth%22;definition+%3D+incomplete;purpose+%3D+undefined;version+%3D+evolving" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=700&color=FFFFFF&multiline=true&repeat=false&width=520&height=120&lines=%24+cat+identity.txt;name+++++++%3D+%22arth%22;definition+%3D+incomplete;purpose+++%3D+undefined;version+++%3D+evolving" />
 </p>
 
 hi! i'm a student developer who enjoys exploring the world of programming (iykyk).

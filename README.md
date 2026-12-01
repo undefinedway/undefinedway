@@ -19,6 +19,7 @@
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1200&pause=250&color=FFFFFF&multiline=true&repeat=true&width=520&height=100&lines=NAME++++++%3A+arth;STATUS++++%3A+not_initialized;INTERESTS+%3A+access_denied;MOOD++++++%3A+undefined" />
 </p>
+
 ## ✴︎ tools & technologies
 
 <div align="center">

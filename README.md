@@ -5,10 +5,6 @@
 
 <br>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1200&pause=250&color=FFFFFF&multiline=true&repeat=true&width=520&height=100&lines=NAME++++++%3A+arth;STATUS++++%3A+not_initialized;INTERESTS+%3A+access_denied;MOOD++++++%3A+undefined" />
-</p>
-
 **student developer · anime enthusiast**
 
 <br>
@@ -19,11 +15,11 @@
 
 ## ୨୧ about me
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=700&color=FFFFFF&multiline=true&repeat=false&width=520&height=120&lines=%24+cat+identity.txt;name+++++++%3D+%22arth%22;definition+%3D+incomplete;purpose+++%3D+undefined;version+++%3D+evolving" />
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1200&pause=250&color=FFFFFF&multiline=true&repeat=true&width=520&height=100&lines=NAME++++++%3A+arth;STATUS++++%3A+not_initialized;INTERESTS+%3A+access_denied;MOOD++++++%3A+undefined" />
 </p>
 
-hi! i'm a student developer who enjoys exploring the world of programming (iykyk).
+hi! i'm a student ######### who enjoys exploring the world of programming (iykyk).
 
 
 <details>

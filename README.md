@@ -24,18 +24,6 @@
 
 hi! i'm a student ######### who enjoys exploring the world of programming (iykyk).
 
-
-<details>
-<summary>𖥔 ݁  more about me</summary>
-
-- currently studying software development.
-- interested in web development.
-- anime enthusiast.
-- music is my comfort zone.
-- ˙𐃷˙
-
-</details>
-
 ---
 
 ## ✴︎ tools & technologies

@@ -2,7 +2,7 @@
  <div align="center">
 
 <img width="480" alt="Bocchi Hitori GIF" src="https://github.com/user-attachments/assets/337e13c9-cf4a-442c-b8e1-a099a0b649b0" />
-
+<br>
 <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=19&duration=2500&pause=1000&color=EBA5C5&center=true&vCenter=true&width=500&lines=hello%2C+world.+%3C3;404%3A+identity+not+found." alt="Typing animation">
 
 <br>

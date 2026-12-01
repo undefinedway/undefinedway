@@ -10,8 +10,6 @@
 
 **student developer · anime enthusiast**
 
-<br>
-
 </div>
 
 ---

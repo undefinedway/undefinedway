@@ -38,8 +38,6 @@
 [ ENTRY_003 ]  que sera, sera — whatever will be, will be.
 ```
 
-*even the unknown has its own way of unfolding.*
-
 ---
 
 <div align="center">
